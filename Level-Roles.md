@@ -9,7 +9,7 @@ For this feature to work, the bot needs the `Manage roles` permission, and the r
 
 ## How to use
 
-In order to add a new level role, use the `/levelrole add` command, specifying the level a user needs to get this role, and the role to give out. (Ex: `/levelrole add level:5 role:@Member` will give the @Member role to any user who passes Level 5 on the [XP system](https://github.com/Pre-Suffix/suffx/wiki/XP system))
+In order to add a new level role, use the `/levelrole add` command, specifying the level a user needs to get this role, and the role to give out. (Ex: `/levelrole add level:5 role:@Member` will give the @Member role to any user who passes Level 5 on the [XP system](https://github.com/Pre-Suffix/suffx/wiki/XP%20system))
 
 To see all roles the bot is currently giving out, use the `/levelrole list` command.
 
