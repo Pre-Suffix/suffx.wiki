@@ -1,4 +1,4 @@
-# 🌟 Autorole
+# 🆕 Autorole
 ℹ️ *Note: This command can only be used by users with Administrator priviliges*
 
 This feature allows the bot to automatically give out roles when a user joins the server.
