@@ -7,6 +7,12 @@ This feature allows the bot to automatically give out roles based on the XP syst
 
 For this feature to work, the bot needs the `Manage roles` permission, and the role to give out must be lower on the server's role list than the bot's highest role.
 
+## Commands
+
+- `/levelrole add` Adds a new role to the level role list.
+- `/levelrole list` Lists all roles in the level role list.
+- `/levelrole remove` Removes a role from the level role list.
+
 ## How to use
 
 In order to add a new level role, use the `/levelrole add` command, specifying the level a user needs to get this role, and the role to give out. (Ex: `/levelrole add level:5 role:@Member` will give the @Member role to any user who passes Level 5 on the [XP system](https://github.com/Pre-Suffix/suffx/wiki/XP%20system))
