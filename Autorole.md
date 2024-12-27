@@ -3,6 +3,10 @@
 
 This feature allows the bot to automatically give out roles when a user joins the server.
 
+## Requirements
+
+For this feature to work, the bot needs the `Manage roles` permission, and the role to give out must be lower on the server's role list than the bot's highest role.
+
 ## How to use
 
 In order to add a new autorole, use the `/autorole add` command, specifying the role you want to give out in the "role" field.
