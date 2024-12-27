@@ -1,6 +1,7 @@
 # SuffX Docs
 
 - [🤖 About me](https://github.com/Pre-Suffix/suffx/blob/main/README.md)
+- [📗 Commands](https://github.com/Pre-Suffix/suffx/wiki/Command%20List)
 
 ## Features
 
