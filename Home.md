@@ -4,7 +4,8 @@
 
 ## Features
 
-- [🌟 Autorole](https://github.com/Pre-Suffix/suffx/wiki/)
+- [🆕 Autorole](https://github.com/Pre-Suffix/suffx/wiki/)
+- [🌟 Level roles](https://github.com/Pre-Suffix/suffx/wiki)
 - [🕧 Rolekeeping](https://github.com/Pre-Suffix/suffx/wiki/)
 - [📜 Message logging](https://github.com/Pre-Suffix/suffx/wiki/)
 
