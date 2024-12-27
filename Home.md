@@ -4,15 +4,15 @@
 
 ## Features
 
-- [🆕 Autorole](https://github.com/Pre-Suffix/suffx/wiki/)
-- [🌟 Level roles](https://github.com/Pre-Suffix/suffx/wiki)
-- [🕧 Rolekeeping](https://github.com/Pre-Suffix/suffx/wiki/)
-- [📜 Message logging](https://github.com/Pre-Suffix/suffx/wiki/)
+- [🆕 Autorole](https://github.com/Pre-Suffix/suffx/wiki/Autorole)
+- [🌟 Level Roles](https://github.com/Pre-Suffix/suffx/wiki/Level%20Roles)
+- [🕧 Rolekeeping](https://github.com/Pre-Suffix/suffx/wiki/Rolekeeping)
+- [📜 Message logging](https://github.com/Pre-Suffix/suffx/wiki/Message%20logging)
 
 <br>
 
-- [💬 Chat](https://github.com/Pre-Suffix/suffx/wiki/)
-- [⭐ Starboard](https://github.com/Pre-Suffix/suffx/wiki/)
-- [⏰ Timer/Reminder](https://github.com/Pre-Suffix/suffx/wiki/)
-- [🤖 Wolfram](https://github.com/Pre-Suffix/suffx/wiki/)
-- [🎖️ XP system](https://github.com/Pre-Suffix/suffx/wiki/)
+- [💬 Chat](https://github.com/Pre-Suffix/suffx/wiki/Chat)
+- [⭐ Starboard](https://github.com/Pre-Suffix/suffx/wiki/Starboard)
+- [⏰ Timer/Reminder](https://github.com/Pre-Suffix/suffx/wiki/Timer)
+- [🤖 Wolfram](https://github.com/Pre-Suffix/suffx/wiki/Wolfram)
+- [🎖️ XP system](https://github.com/Pre-Suffix/suffx/wiki/XP%20system)
