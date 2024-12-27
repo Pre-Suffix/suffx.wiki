@@ -4,6 +4,7 @@ This feature allows you to set timers to remind you of something.
 
 ## Commands
 
+ℹ️ *Note: The non-slash command equivalent of this command still works (`.timer` or `.reminder`)*
 - `/timer set` Creates a new timer, with a given duration and, if you wish, a reminder.
 - `/timer list` Lists all upcoming timers
 
