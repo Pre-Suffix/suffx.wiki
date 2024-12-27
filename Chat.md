@@ -8,7 +8,7 @@ This feature uses OpenAI's ChatGPT to enable conversations with the bot.
 - `/chat end` Ends and saves a conversation you started using the command above.
 - `/chat fetch` Fetches all previous conversations you had with the bot, and allows you to save any specific one.
 - `/chat sendonce` Same as `/chat send`, but doesn't save your conversation.
-- `/chat completion` Uses old-style GPT completion instead of ChatGPT.
+- `/chat completion` Uses old-style GPT completion instead of ChatGPT (This command is also available as `.ai`).
 
 ## How to use
 
