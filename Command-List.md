@@ -54,6 +54,27 @@ A list with all currently available commands in the bot
     - `/starboard random` Retrieves a random message that has gone to the server's board.
 - `/strokeit` Turns any text input into a messily-typed version.
 
+## 🎵 Music
+
+- [`/music`](https://github.com/Pre-Suffix/suffx/wiki/Chat)
+    - `/music join` Joins a voice channel the user is in.
+    - `/music play`
+        - `/music play file` Adds or plays a song from a file the user sends.
+        - `/music play url` Adds or plays a song from an URL
+        - `/music play youtube` Adds or plays a song from a YouTube video.
+    - `/music loop`
+        - `/music loop enable` Enables the queue to loop once it reaches the end.
+        - `/music loop disable` Disables the functionality above.
+    - `/music stats` Displays stats about the current music session.
+    - `/music queue` Displays the current music queue.
+    - `/music nowplaying` Displays the music currently playing.
+    - `/music setvolume` Changes the volume music is being played at.
+    - `/music skip` Skips the current track
+    - `/music pause` Pauses bot playback.
+    - `/music resume` Resumes bot playback.
+    - `/music restart` Stops current song and restarts playback from the start of the queue.
+    - `/music leave` Makes the bot leave the voice channel and deletes the queue.
+
 ## ℹ️ User, Server & Bot
 
 - `/avatar` Retrieves a user's default avatar, and server avatar if available.
