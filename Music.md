@@ -1,6 +1,8 @@
 # 🎵 Music
 
-This feature allows the bot to broadcast music on a voice channel.
+This feature allows the bot to broadcast music on a voice channel. <br>
+
+**ℹ️ NOTE:** If possible, always use `/music play youtube`. The other two options are prone to a bug where the music will stop playing before it's over. If you feel like you can fix this issue, feel free to fork the project and submit a pull request.
 
 ## Commands
 
@@ -38,7 +40,3 @@ If you reach the end of the queue, and you haven't enabled queue looping with `/
 If at any point you forget what settings are currently active (such as volume or looping), you can run `/music stats` to see a summary of the current state of the music session.
 
 After you're done listening to music, you can either run `/music leave`, wait for the queue to end (given that looping isn't enabled), or disconnect the bot from the voice channel. Any of these three will delete the current queue and make the bot available to start another music session.
-
-***
-
-**[ NOTE ]** If possible, always use `/music play youtube`. The other two options are prone to a bug where the music will stop playing before it's over, which I cannot fix as it's related to how fast the bot can download the file from those sources.
