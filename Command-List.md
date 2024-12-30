@@ -62,11 +62,13 @@ A list with all currently available commands in the bot
         - `/music play file` Adds or plays a song from a file the user sends.
         - `/music play url` Adds or plays a song from an URL
         - `/music play youtube` Adds or plays a song from a YouTube video.
+        - `/music play playlist` Adds all videos from a YouTube playlist to the queue.
     - `/music loop`
         - `/music loop enable` Enables the queue to loop once it reaches the end.
         - `/music loop disable` Disables the functionality above.
     - `/music stats` Displays stats about the current music session.
     - `/music queue` Displays the current music queue.
+    - `/music shuffle` Shuffles all upcoming tracks, but doesn't change the order of ones previously played.
     - `/music nowplaying` Displays the music currently playing.
     - `/music setvolume` Changes the volume music is being played at.
     - `/music skip` Skips the current track
