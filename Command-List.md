@@ -56,7 +56,7 @@ A list with all currently available commands in the bot
 
 ## 🎵 Music
 
-- [`/music`](https://github.com/Pre-Suffix/suffx/wiki/Chat)
+- [`/music`](https://github.com/Pre-Suffix/suffx/wiki/Music)
     - `/music join` Joins a voice channel the user is in.
     - `/music play`
         - `/music play file` Adds or plays a song from a file the user sends.
