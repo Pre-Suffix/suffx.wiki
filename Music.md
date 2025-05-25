@@ -9,9 +9,9 @@ This feature allows the bot to broadcast music on a voice channel. <br>
 - `/music loop` Changes what looping mode the session is using.
 - `/music stats` Displays stats about the current music session.
 - `/music queue` Displays the current music queue.
-- `/music shuffle` Shuffles all upcoming tracks, but doesn't change the order of ones previously played.
-- `/music nowplaying` Displays the music currently playing.
-- `/music volume` Changes the volume music is being played at.
+- `/music shuffle` Shuffles the queue (can shuffle the entire queue or only upcoming tracks).
+- `/music nowplaying` Displays the track currently playing.
+- `/music volume` Changes the volume tracks are being played at.
 - `/music skip` Stops playback of current track and skips to any future track.
 - `/music pause` Pauses playback.
 - `/music resume` Resumes playback.
