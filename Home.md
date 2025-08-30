@@ -9,6 +9,7 @@
 - [🌟 Level Roles](https://github.com/Pre-Suffix/suffx/wiki/Level%20Roles)
 - [🕧 Rolekeeping](https://github.com/Pre-Suffix/suffx/wiki/Rolekeeping)
 - [📜 Message logging](https://github.com/Pre-Suffix/suffx/wiki/Message%20logging)
+- [🎙️ Soapbox](https://github.com/Pre-Suffix/suffx/wiki/Soapbox)
 
 <br>
 
