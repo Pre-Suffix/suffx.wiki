@@ -13,7 +13,6 @@
 
 <br>
 
-- [💬 Chat](https://github.com/Pre-Suffix/suffx/wiki/Chat)
 - [🎵 Music](https://github.com/Pre-Suffix/suffx/wiki/Music)
 - [⭐ Starboard](https://github.com/Pre-Suffix/suffx/wiki/Starboard)
 - [⏰ Timer/Reminder](https://github.com/Pre-Suffix/suffx/wiki/Timer)
