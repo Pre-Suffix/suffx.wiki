@@ -1,3 +1,8 @@
+# NOTE: This system has been removed since 1.4b245. This page is just here for legacy purposes, and is not valid with the most up-to-date versions of the bot.
+
+
+***
+
 # 💬 Chat
 
 This feature uses OpenAI's ChatGPT to enable conversations with the bot.
