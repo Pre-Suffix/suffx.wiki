@@ -11,6 +11,8 @@ This feature allows users to gather XP every time they send a message.
 
 This feature is always enabled, and will reward any user that sends a message with a random value between 10 and 20 of XP, doubling that value if it's a weekend. However, to avoid XP farming, there's a 15 second cool down between messages that can give out XP.
 
-Every 5000 XP a user gets, they increase their level by one.
+Levels are calculated with the following formula:
+
+$$\max{(\lfloor\dfrac{\log(xp / 1000)}{\log(1.1)}\rfloor, -1)} + 1$$
 
 For server admins who want to reward users that have sent a lot of messages, you can use the [level roles system](https://github.com/Pre-Suffix/suffx/wiki/Level%20Roles) to automatically give out roles based on a user's level.
